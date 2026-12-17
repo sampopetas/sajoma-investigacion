@@ -17,3 +17,11 @@ Sitio estático editorial para publicar en GitHub Pages. Incluye las 45 fotograf
 - Comprueba que el repositorio público y el tamaño total de archivos se ajusten a las políticas vigentes de GitHub.
 
 El sitio no requiere servidor, base de datos ni instalación de dependencias. Las fuentes tipográficas cargan desde Google Fonts; si no hay conexión, se usan fuentes de respaldo.
+
+## Publicación científica
+
+- Versión web: `publicacion/articulo.html`
+- PDF descargable: `publicacion/SAJOMA-articulo-cientifico.pdf`
+- Archivo fuente editable: `publicacion/articulo.html`
+- Fuentes científicas: `FUENTES_SAJOMA.md`
+- Informe de validación: `INFORME_VALIDACION_SAJOMA.md`

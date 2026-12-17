@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SAJOMA: agua medible, decisiones más cercanas</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="publicacion.css">
+</head>
+<body class="article-page">
+  <nav class="article-nav">
+    <a href="../index.html#publicacion" class="article-brand">SAJOMA <span>/ PUBLICACIÓN CIENTÍFICA</span></a>
+    <a href="SAJOMA-articulo-cientifico.pdf" download>Descargar PDF ↓</a>
+  </nav>
+  <main>
+    <header class="article-cover">
+      <img class="article-logo" src="../media/sima-logo.png" alt="Logo del Semillero SIMA">
+      <p>PUBLICACIÓN CIENTÍFICA · 2026</p>
+      <h1>SAJOMA: agua medible, decisiones más cercanas</h1>
+      <p class="article-subtitle">Una trayectoria de instrumentación, aprendizaje y búsqueda de autonomía tecnológica para el monitoreo de turbidez</p>
+      <div class="article-authors"><strong>Samuel Cataño</strong><br><strong>Jorge Eliecer Carvajal Alcaraz</strong><br>Semillero SIMA · Centro de Tecnología de la Manufactura Avanzada · SENA</div>
+      <figure><img src="../media/IMG-20260305-WA0004.jpg" alt="Fotografía original de una actividad del proyecto SAJOMA"><figcaption>Fotografía original del archivo documental SAJOMA.</figcaption></figure>
+    </header>
+    <article class="article-body">
+      <aside class="article-toc"><h2>Contenido</h2><ol>
+        <li><a href="#resumen">Resumen</a></li><li><a href="#contexto">Contexto y punto de partida</a></li><li><a href="#historia">Historia del proyecto</a></li><li><a href="#fundamentos">Fundamentos físicos</a></li><li><a href="#prototipos">Evolución de prototipos</a></li><li><a href="#transferencia">Transferencia y experiencia territorial</a></li><li><a href="#estado">Estado actual y proyección</a></li><li><a href="#conclusiones">Conclusiones</a></li><li><a href="#referencias">Referencias</a></li>
+      </ol></aside>
+      <section id="resumen">
+        <p class="article-kicker">Resumen ejecutivo</p><h2>Resumen</h2>
+        <p>SAJOMA es una iniciativa del semillero SIMA orientada a hacer más accesibles las primeras mediciones de calidad del agua mediante instrumentación y automatización. El proyecto se desarrolló a partir de sensores multiparamétricos, plataformas de adquisición como ESP32 y experiencias de visualización de datos, hasta concentrarse en el desarrollo de un sensor propio de turbidez. Esta publicación reconstruye su trayectoria con base en el relato disponible, la ponencia del II Encuentro de Investigadores SENA 2026 y el archivo fotográfico y audiovisual original.</p>
+        <p>El desarrollo óptico ha explorado aproximadamente tres configuraciones: transmisión próxima a 180° y medición de dispersión próxima a 90°. Las pruebas han permitido identificar necesidades de acondicionamiento eléctrico, estabilidad de señales, calibración y contraste con instrumentos de referencia. En el estado documentado, no existe una validación completa frente a un equipo comercial ni se presentan datos cuantitativos de precisión o exactitud. Por ello, el artículo distingue entre prototipos construidos, actividades realizadas y objetivos aún pendientes.</p>
+        <p><strong>Palabras clave:</strong> turbidez, nefelometría, sensor óptico, ESP32, IoT, LoRaWAN, calidad del agua, investigación aplicada.</p>
+      </section>
+      <section id="contexto">
+        <p class="article-kicker">01 · Contexto</p><h2>Un problema visible en la infraestructura</h2>
+        <p>La turbidez describe la claridad relativa del agua y está asociada con partículas suspendidas que dispersan la luz incidente. Su control es relevante porque las partículas pueden transportar microorganismos u otros contaminantes y afectan los procesos de potabilización (US Geological Survey [USGS], 2026). La Organización Mundial de la Salud señala que la turbidez es un parámetro operativo importante y que su medición permite reconocer cambios en el suministro y apoyar la gestión de la calidad del agua (Organización Mundial de la Salud [OMS], 2022).</p>
+        <p>En Colombia, la Resolución 2115 de 2007 establece características, instrumentos básicos y valores máximos admisibles aplicables a la calidad del agua para consumo humano. Entre los instrumentos básicos se encuentra el Índice de Riesgo de Calidad del Agua para Consumo Humano (IRCA), utilizado para clasificar el riesgo asociado a las características físicas, químicas y microbiológicas del suministro (Ministerio de la Protección Social y Ministerio de Ambiente, Vivienda y Desarrollo Territorial, 2007).</p>
+        <blockquote>Medir no reemplaza la potabilización ni la vigilancia sanitaria. Es una forma de anticipar preguntas y orientar decisiones.</blockquote>
+      </section>
+      <section id="historia">
+        <p class="article-kicker">02 · Trayectoria</p><h2>La historia de SAJOMA dentro de SIMA</h2>
+        <p>SAJOMA nació como una iniciativa del semillero SIMA orientada a combinar aprendizaje práctico, investigación aplicada y solución tecnológica. Su punto de partida fue explorar variables de calidad del agua con módulos comerciales y plataformas de adquisición. El proyecto integró progresivamente sensores, sistemas electrónicos, alimentación, comunicación y visualización.</p>
+        <div class="article-timeline">
+          <article><span>1</span><div><b>Exploración</b><p>Variables como pH, conductividad, turbidez y temperatura.</p></div></article>
+          <article><span>2</span><div><b>Integración</b><p>Uso de ESP32 y Blynk para adquisición y visualización.</p></div></article>
+          <article><span>3</span><div><b>Transferencia</b><p>Piloto y recuperación del módulo con SENA Urabá.</p></div></article>
+          <article><span>4</span><div><b>Especialización</b><p>Desarrollo propio y especializado de un sensor de turbidez.</p></div></article>
+        </div>
+        <figure class="article-figure"><img src="../media/IMG-20260318-WA0010.jpg" alt="Módulo de monitoreo utilizado en una prueba de campo"><figcaption><strong>Figura 1.</strong> Experiencia de monitoreo y transferencia con un módulo instalado en un estanque. Evidencia documental; no constituye por sí sola una medición validada.</figcaption></figure>
+      </section>
+      <section id="fundamentos">
+        <p class="article-kicker">03 · Fundamentos físicos</p><h2>Partículas, luz y geometría</h2>
+        <p>La nefelometría mide la luz que las partículas dispersan respecto al haz incidente. En aplicaciones de turbidez, una geometría a 90° permite comparar la intensidad dispersada bajo condiciones controladas. La transmisión óptica observa la luz que continúa aproximadamente en la dirección original y puede disminuir a medida que la cantidad de partículas absorbe o dispersa el haz.</p>
+        <p>La ISO 7027-1:2016 establece principios para determinar la turbidez por dispersión de luz infrarroja en aguas potables y naturales. El método requiere controlar longitud de onda, geometría, bandeja, aireación, blancos y calibración (International Organization for Standardization [ISO], 2016). Por ello, una lectura obtenida con un fotodiodo no puede llamarse NTU hasta que exista trazabilidad y una relación verificable con patrones apropiados.</p>
+        <div class="article-grid"><div class="article-concept"><b>180° · Transmisión</b><p>El detector observa el remanente del haz que atraviesa la muestra.</p></div><div class="article-concept"><b>90° · Dispersión</b><p>El detector observa la luz desviada lateralmente.</p></div></div>
+        <p>La calibración puede realizarse con suspensiones de referencia como formazina. Sin embargo, el tamaño, color y composición de las partículas pueden producir respuestas distintas aunque dos muestras tengan apariencia visual similar. La trazabilidad debe conservar muestras, unidades, rangos y condiciones de medición.</p>
+      </section>
+      <section id="prototipos">
+        <p class="article-kicker">04 · Desarrollo tecnológico</p><h2>La evolución de los prototipos</h2>
+        <p>El desarrollo registrado permitió construir aproximadamente tres configuraciones de sensor. Las diferencias estaban relacionadas con la posición de la fuente y el detector, la sensibilidad a la concentración de partículas y la estabilidad de la señal electrónica. También se exploró el paso desde fotodiodos comunes hacia etapas de acondicionamiento basadas en amplificadores operacionales y filtros.</p>
+        <table><thead><tr><th>Configuración documentada</th><th>Geometría explorada</th><th>Propósito</th><th>Estado</th></tr></thead><tbody>
+          <tr><td>Inicial</td><td>Varias posiciones ópticas</td><td>Observar respuesta y sensibilidad</td><td>Investigación realizada</td></tr>
+          <tr><td>Intermedia</td><td>Transmisión aproximadamente 180°</td><td>Medir remanente del haz</td><td>Experimentación realizada</td></tr>
+          <tr><td>Especializada</td><td>Dispersión aproximadamente 90°</td><td>Evaluar sensibilidad lateral</td><td>Desarrollo en curso</td></tr>
+        </tbody></table>
+        <p class="article-note">Nota: esta clasificación resume la evolución descrita en los materiales internos. No reemplaza un registro experimental con repeticiones, rango de concentraciones, desviaciones ni datos numéricos.</p>
+      </section>
+      <section id="transferencia">
+        <p class="article-kicker">05 · Experiencia territorial</p><h2>Transferencia tecnológica y aprendizaje compartido</h2>
+        <p>Con SENA Urabá se realizó una experiencia de transferencia donde el módulo fue utilizado en estanques para la toma de datos en tiempo real. El equipo recuperó el módulo después de una falla y utilizó la experiencia para identificar necesidades de reparación, mantenimiento y apropiación local. El pilotaje mostró que una solución técnica debe ser comprensible y reparable para continuar operando en manos de otros usuarios.</p>
+        <p>En REDCOLSI y el encuentro de investigadores desarrollado en Amazonas, el proyecto presentó una simulación matemática del proceso de sensado y conoció otras realidades locales de investigación. El equipo planeó llevar muestras de agua para mostrar que su claridad visual no equivale a seguridad sanitaria, pero finalmente no fue posible transportarlas por la ausencia de condiciones garantizadas de conservación.</p>
+        <figure class="article-figure"><img src="../media/IMG-20260605-WA0019.jpeg" alt="Muestra utilizada durante la experimentación"><figcaption><strong>Figura 2.</strong> Preparación de muestras de laboratorio. La presencia de una botella no demuestra por sí sola un resultado de calidad del agua.</figcaption></figure>
+      </section>
+      <section id="estado">
+        <p class="article-kicker">06 · Estado actual</p><h2>Lo obtenido, lo pendiente y lo siguiente</h2>
+        <div class="article-status"><article><b>Realizado</b><p>Prototipos, exploración óptica, integración electrónica, visualización, pilotaje, transferencia y participación en eventos.</p></article><article><b>Pendiente</b><p>Rango de medición, calibración, comparación patrón, repetibilidad, precisión, incertidumbre y comportamiento en campo.</p></article><article><b>Próximo objetivo</b><p>Diseño final, impresión 3D, prueba en campo, gemelo digital y lectura reproducible expresada en NTU.</p></article></div>
+        <p>El avance hacia comunicación remota puede apoyarse en la arquitectura LoRaWAN, cuya especificación técnica define mecanismos de comunicación entre dispositivos finales y redes orientados a enlaces de bajo consumo y gran alcance (LoRa Alliance, 2020). El despliegue debe estudiarse según cobertura, región, energía, servidor, seguridad y privacidad.</p>
+      </section>
+      <section id="conclusiones">
+        <p class="article-kicker">07 · Cierre</p><h2>Conclusiones</h2>
+        <ol class="article-conclusions"><li>SAJOMA demuestra que un semillero puede transformar una necesidad social en una pregunta científica e iterar soluciones con recursos disponibles.</li><li>El desarrollo óptico requiere diferenciar transmisión y dispersión y validar cada geometría con patrones trazables.</li><li>La transferencia con SENA Urabá mostró el valor del mantenimiento, la reparación y la apropiación local.</li><li>La participación en REDCOLSI y Amazonas amplió el contexto territorial y la interlocución con otras experiencias.</li><li>El siguiente paso no es afirmar precisión, sino documentar calibración, comparar con instrumentos de referencia y establecer límites de uso.</li></ol>
+      </section>
+      <section id="referencias">
+        <p class="article-kicker">08 · Referencias</p><h2>Fuentes científicas consultadas</h2>
+        <h3>Documentación interna SAJOMA</h3>
+        <ol class="article-references"><li>Cataño, S., y Carvajal Alcaraz, J. E. (2026). <em>SAJOMA: turbidez para acercar la potabilización de agua a comunidades rurales</em>. II Encuentro de Investigadores SENA, 28 de octubre de 2026.</li><li>Semillero SIMA, Centro de Tecnología de la Manufactura Avanzada, SENA. (2026). <em>Registros de prototipado y validación del sensor de turbidez</em>. Material interno suministrado.</li><li>SENA Urabá y Semillero SIMA. (2025–2026). <em>Experiencia de transferencia de conocimiento y piloto de monitoreo</em>. Material interno suministrado.</li></ol>
+        <h3>Fuentes externas</h3>
+        <ol class="article-references"><li>Droujko, J., Molnar, P., y Floriancic, M. (2021). A low-cost turbidity sensor for deployment in rivers. <em>EGU General Assembly 2021</em>. https://doi.org/10.5194/egusphere-egu21-13337</li><li>International Organization for Standardization. (2016). <em>ISO 7027-1:2016: Water quality — Determination of turbidity — Part 1: Quantitative methods</em>. https://www.iso.org/standard/62801.html</li><li>LoRa Alliance. (2020). <em>LoRaWAN L2 1.0.4 Specification</em>. https://resources.lora-alliance.org/technical-specifications/ts001-1-0-4-lorawan-l2-1-0-4-specification</li><li>Ministerio de la Protección Social y Ministerio de Ambiente, Vivienda y Desarrollo Territorial. (2007). <em>Resolución 2115 de 2007</em>. https://www.minsalud.gov.co/</li><li>Organización Mundial de la Salud. (2022). <em>Guidelines for drinking-water quality: Fourth edition incorporating the first and second addenda</em>. https://www.who.int/publications/i/item/9789240045064</li><li>US Geological Survey. (2026). <em>Turbidity and water</em>. https://www.usgs.gov/water-science-school/science/turbidity-and-water</li></ol>
+        <p class="article-contact">Contacto institucional: <a href="mailto:jcarvajala@sena.edu.co">jcarvajala@sena.edu.co</a></p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
