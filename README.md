@@ -23,5 +23,6 @@ El sitio no requiere servidor, base de datos ni instalación de dependencias. La
 - Versión web: `publicacion/articulo.html`
 - PDF descargable: `publicacion/SAJOMA-articulo-cientifico.pdf`
 - Archivo fuente editable: `publicacion/articulo.html`
+- Copia editable compatible con Word: `publicacion/SAJOMA-articulo-cientifico-fuente.doc`
 - Fuentes científicas: `FUENTES_SAJOMA.md`
 - Informe de validación: `INFORME_VALIDACION_SAJOMA.md`

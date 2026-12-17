@@ -6,6 +6,7 @@ Fecha: 16 de diciembre de 2026
 
 - `publicacion/SAJOMA-articulo-cientifico.pdf`: PDF generado desde la versión HTML con texto seleccionable.
 - `publicacion/articulo.html`: fuente editable de la versión en línea.
+- `publicacion/SAJOMA-articulo-cientifico-fuente.doc`: copia compatible con Microsoft Word.
 - `publicacion/publicacion.css`: identidad visual, estilos responsivos y estilos de impresión.
 - `FUENTES_SAJOMA.md`: listado de documentación interna y fuentes externas.
 - `media/sima-logo.png`: logo adjunto incorporado sin reemplazar recursos originales.
